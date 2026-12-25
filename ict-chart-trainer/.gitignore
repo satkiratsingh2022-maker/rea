@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Raw downloads (processed JSONs live in data/market/)
+data/raw/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+npm-debug.log*

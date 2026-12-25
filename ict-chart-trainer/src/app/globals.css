@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #0a0d12;
+  --bg-surface: #11161f;
+  --bg-elevated: #171e2a;
+  --bg-hover: #1e2736;
+  --border-subtle: #232d3f;
+  --border-strong: #324058;
+  --text-primary: #eef2f7;
+  --text-secondary: #9aa7bd;
+  --text-muted: #64748b;
+  --accent-blue: #38bdf8;
+  --accent-green: #22c55e;
+  --accent-red: #ef4444;
+  --accent-amber: #f59e0b;
+  --accent-purple: #a855f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-feature-settings: "tnum" on, "lnum" on;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom TradingView-style slim scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #273245;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4b67;
+}
+
+.glass-panel {
+  background: rgba(17, 22, 31, 0.94);
+  border: 1px solid var(--border-subtle);
+}
+
+.tv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: all 140ms ease;
+}
+
+.tv-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

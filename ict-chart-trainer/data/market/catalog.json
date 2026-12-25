@@ -1,0 +1,734 @@
+[
+  {
+    "symbol": "EURUSD",
+    "displayName": "EUR / USD Spot FX",
+    "category": "Forex",
+    "exchange": "FX Spot (FTMO MT5)",
+    "currency": "USD",
+    "timezone": "UTC",
+    "digits": 5,
+    "pipSize": 0.0001,
+    "unitLabel": "pips",
+    "source": "Gianniskas/mt5-m1-bars-us500-eurusd-xauusd (FTMO-Server4)",
+    "sourceUrl": "https://github.com/Gianniskas/mt5-m1-bars-us500-eurusd-xauusd",
+    "license": "Public GitHub dataset (research/backtesting)",
+    "volumeNote": "Tick count per bar (spot FX has no centralized exchange volume)",
+    "caveat": "Mid-price OHLC ((bid+ask)/2) from MT5 broker feed; spreads are excluded from candles.",
+    "sessions": [
+      "Asian",
+      "London",
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "15m": {
+        "timeframe": "15m",
+        "bars": 2400,
+        "start": "2026-04-13 00:00",
+        "end": "2026-05-15 23:45",
+        "startTs": 1776038400,
+        "endTs": 1778888700
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 2000,
+        "start": "2026-03-19 08:00",
+        "end": "2026-05-15 23:30",
+        "startTs": 1773907200,
+        "endTs": 1778887800
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 2000,
+        "start": "2026-01-20 16:00",
+        "end": "2026-05-15 23:00",
+        "startTs": 1768924800,
+        "endTs": 1778886000
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 1200,
+        "start": "2025-08-07 00:00",
+        "end": "2026-05-15 20:00",
+        "startTs": 1754524800,
+        "endTs": 1778875200
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 355,
+        "start": "2025-01-02 00:00",
+        "end": "2026-05-15 00:00",
+        "startTs": 1735776000,
+        "endTs": 1778803200
+      }
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "displayName": "Gold Spot (XAU/USD)",
+    "category": "Gold & Indices",
+    "exchange": "CFD Spot (FTMO MT5)",
+    "currency": "USD",
+    "timezone": "UTC",
+    "digits": 2,
+    "pipSize": 0.1,
+    "unitLabel": "pts",
+    "source": "Gianniskas/mt5-m1-bars-us500-eurusd-xauusd (FTMO-Server4)",
+    "sourceUrl": "https://github.com/Gianniskas/mt5-m1-bars-us500-eurusd-xauusd",
+    "license": "Public GitHub dataset (research/backtesting)",
+    "volumeNote": "Tick count per bar (broker CFD feed)",
+    "caveat": "Mid-price OHLC ((bid+ask)/2). Spot gold prices differ slightly across brokers.",
+    "sessions": [
+      "Asian",
+      "London",
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "15m": {
+        "timeframe": "15m",
+        "bars": 2400,
+        "start": "2026-04-09 22:00",
+        "end": "2026-05-15 23:45",
+        "startTs": 1775772000,
+        "endTs": 1778888700
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 2000,
+        "start": "2026-03-16 13:00",
+        "end": "2026-05-15 23:30",
+        "startTs": 1773666000,
+        "endTs": 1778887800
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 2000,
+        "start": "2026-01-13 21:00",
+        "end": "2026-05-15 23:00",
+        "startTs": 1768338000,
+        "endTs": 1778886000
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 1200,
+        "start": "2025-08-06 00:00",
+        "end": "2026-05-15 20:00",
+        "startTs": 1754438400,
+        "endTs": 1778875200
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 353,
+        "start": "2025-01-02 00:00",
+        "end": "2026-05-15 00:00",
+        "startTs": 1735776000,
+        "endTs": 1778803200
+      }
+    }
+  },
+  {
+    "symbol": "US500",
+    "displayName": "S&P 500 Index (US500.cash)",
+    "category": "Gold & Indices",
+    "exchange": "Index CFD (FTMO MT5)",
+    "currency": "USD",
+    "timezone": "UTC",
+    "digits": 2,
+    "pipSize": 1.0,
+    "unitLabel": "handles",
+    "source": "Gianniskas/mt5-m1-bars-us500-eurusd-xauusd (FTMO-Server4)",
+    "sourceUrl": "https://github.com/Gianniskas/mt5-m1-bars-us500-eurusd-xauusd",
+    "license": "Public GitHub dataset (research/backtesting)",
+    "volumeNote": "Tick count per bar (broker CFD feed)",
+    "caveat": "Cash CFD mid-price OHLC tracking S&P 500. Minor basis vs CME ES futures.",
+    "sessions": [
+      "Asian",
+      "London",
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "15m": {
+        "timeframe": "15m",
+        "bars": 2400,
+        "start": "2026-04-09 22:00",
+        "end": "2026-05-15 23:45",
+        "startTs": 1775772000,
+        "endTs": 1778888700
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 2000,
+        "start": "2026-03-17 05:30",
+        "end": "2026-05-15 23:30",
+        "startTs": 1773725400,
+        "endTs": 1778887800
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 2000,
+        "start": "2026-01-14 10:00",
+        "end": "2026-05-15 23:00",
+        "startTs": 1768384800,
+        "endTs": 1778886000
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 1200,
+        "start": "2025-08-06 04:00",
+        "end": "2026-05-15 20:00",
+        "startTs": 1754452800,
+        "endTs": 1778875200
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 354,
+        "start": "2025-01-02 00:00",
+        "end": "2026-05-15 00:00",
+        "startTs": 1735776000,
+        "endTs": 1778803200
+      }
+    }
+  },
+  {
+    "symbol": "NIFTY50",
+    "displayName": "NIFTY 50 Index",
+    "category": "Indian Stocks (NSE)",
+    "exchange": "NSE",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "digits": 2,
+    "pipSize": 1.0,
+    "unitLabel": "pts",
+    "source": "technovusin/nifty50-historical-data (1m) & Yahoo Finance (1D)",
+    "sourceUrl": "https://github.com/technovusin/nifty50-historical-data",
+    "license": "MIT (repository) / Yahoo Finance personal research use",
+    "volumeNote": "Aggregate constituent stock volume (1m); Daily index Yahoo volume may report 0",
+    "caveat": "NSE regular session is 09:15\u201315:30 IST. Intraday candles are resampled from authentic 1m IST bars.",
+    "sessions": [
+      "NSE Open",
+      "NSE Mid",
+      "NSE Close"
+    ],
+    "timeframes": {
+      "1m": {
+        "timeframe": "1m",
+        "bars": 2500,
+        "start": "2026-12-16 05:50",
+        "end": "2026-12-24 09:59",
+        "startTs": 1797400200,
+        "endTs": 1798106340
+      },
+      "5m": {
+        "timeframe": "5m",
+        "bars": 2400,
+        "start": "2026-11-09 03:45",
+        "end": "2026-12-24 09:55",
+        "startTs": 1794195900,
+        "endTs": 1798106100
+      },
+      "15m": {
+        "timeframe": "15m",
+        "bars": 1429,
+        "start": "2026-10-01 03:45",
+        "end": "2026-12-24 09:45",
+        "startTs": 1790826300,
+        "endTs": 1798105500
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 743,
+        "start": "2026-10-01 03:45",
+        "end": "2026-12-24 09:45",
+        "startTs": 1790826300,
+        "endTs": 1798105500
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 400,
+        "start": "2026-10-01 03:45",
+        "end": "2026-12-24 09:45",
+        "startTs": 1790826300,
+        "endTs": 1798105500
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 115,
+        "start": "2026-10-01 03:45",
+        "end": "2026-12-24 07:45",
+        "startTs": 1790826300,
+        "endTs": 1798098300
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 986,
+        "start": "2022-12-21 00:00",
+        "end": "2026-12-21 00:00",
+        "startTs": 1671580800,
+        "endTs": 1797811200
+      }
+    }
+  },
+  {
+    "symbol": "BANKNIFTY",
+    "displayName": "BANK NIFTY Index",
+    "category": "Indian Stocks (NSE)",
+    "exchange": "NSE",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "digits": 2,
+    "pipSize": 1.0,
+    "unitLabel": "pts",
+    "source": "technovusin/banknifty-historical-data",
+    "sourceUrl": "https://github.com/technovusin/banknifty-historical-data",
+    "license": "Open GitHub dataset (educational/research use)",
+    "volumeNote": "Aggregate constituent volume per bar",
+    "caveat": "NSE regular session is 09:15\u201315:30 IST. Resampled strictly from authentic 1m IST bars.",
+    "sessions": [
+      "NSE Open",
+      "NSE Mid",
+      "NSE Close"
+    ],
+    "timeframes": {
+      "1m": {
+        "timeframe": "1m",
+        "bars": 2500,
+        "start": "2026-12-16 05:50",
+        "end": "2026-12-24 09:59",
+        "startTs": 1797400200,
+        "endTs": 1798106340
+      },
+      "5m": {
+        "timeframe": "5m",
+        "bars": 2000,
+        "start": "2026-11-17 05:50",
+        "end": "2026-12-24 09:55",
+        "startTs": 1794894600,
+        "endTs": 1798106100
+      },
+      "15m": {
+        "timeframe": "15m",
+        "bars": 930,
+        "start": "2026-11-02 03:45",
+        "end": "2026-12-24 09:45",
+        "startTs": 1793591100,
+        "endTs": 1798105500
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 484,
+        "start": "2026-11-02 03:45",
+        "end": "2026-12-24 09:45",
+        "startTs": 1793591100,
+        "endTs": 1798105500
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 261,
+        "start": "2026-11-02 03:45",
+        "end": "2026-12-24 09:45",
+        "startTs": 1793591100,
+        "endTs": 1798105500
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 75,
+        "start": "2026-11-02 03:45",
+        "end": "2026-12-24 07:45",
+        "startTs": 1793591100,
+        "endTs": 1798098300
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 38,
+        "start": "2026-11-02 00:00",
+        "end": "2026-12-24 00:00",
+        "startTs": 1793577600,
+        "endTs": 1798070400
+      }
+    }
+  },
+  {
+    "symbol": "RELIANCE.NS",
+    "displayName": "Reliance Industries",
+    "category": "Indian Stocks (NSE)",
+    "exchange": "NSE",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "digits": 2,
+    "pipSize": 0.1,
+    "unitLabel": "\u20b9",
+    "source": "modimanan7777-ops/indian-market-daily-ohlcv-data (1D) & NFO Futures sample (1m)",
+    "sourceUrl": "https://github.com/modimanan7777-ops/indian-market-daily-ohlcv-data",
+    "license": "Yahoo Finance / public sample (non-commercial education)",
+    "volumeNote": "Traded share volume (Daily cash equity) / contract volume (1m futures)",
+    "caveat": "1m/5m intraday uses Sep 15, 2026 RELIANCE26SEPFUT sample; Daily covers Dec 2022\u2013Dec 2026 cash equity.",
+    "sessions": [
+      "NSE Open",
+      "NSE Mid",
+      "NSE Close"
+    ],
+    "timeframes": {
+      "1m": {
+        "timeframe": "1m",
+        "bars": 396,
+        "start": "2026-09-15 03:30",
+        "end": "2026-09-15 10:10",
+        "startTs": 1789443000,
+        "endTs": 1789467000
+      },
+      "5m": {
+        "timeframe": "5m",
+        "bars": 78,
+        "start": "2026-09-15 03:45",
+        "end": "2026-09-15 10:10",
+        "startTs": 1789443900,
+        "endTs": 1789467000
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 987,
+        "start": "2022-12-21 00:00",
+        "end": "2026-12-21 00:00",
+        "startTs": 1671580800,
+        "endTs": 1797811200
+      }
+    }
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "displayName": "HDFC Bank Ltd.",
+    "category": "Indian Stocks (NSE)",
+    "exchange": "NSE",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "digits": 2,
+    "pipSize": 0.1,
+    "unitLabel": "\u20b9",
+    "source": "modimanan7777-ops/indian-market-daily-ohlcv-data (1D) & NFO Futures sample (1m)",
+    "sourceUrl": "https://github.com/modimanan7777-ops/indian-market-daily-ohlcv-data",
+    "license": "Yahoo Finance / public sample (non-commercial education)",
+    "volumeNote": "Traded share volume (Daily) / contract volume (1m futures)",
+    "caveat": "1m/5m intraday uses Sep 15, 2026 HDFCBANK26SEPFUT sample; Daily covers Dec 2022\u2013Dec 2026 cash equity.",
+    "sessions": [
+      "NSE Open",
+      "NSE Mid",
+      "NSE Close"
+    ],
+    "timeframes": {
+      "1m": {
+        "timeframe": "1m",
+        "bars": 396,
+        "start": "2026-09-15 03:30",
+        "end": "2026-09-15 10:10",
+        "startTs": 1789443000,
+        "endTs": 1789467000
+      },
+      "5m": {
+        "timeframe": "5m",
+        "bars": 78,
+        "start": "2026-09-15 03:45",
+        "end": "2026-09-15 10:10",
+        "startTs": 1789443900,
+        "endTs": 1789467000
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 987,
+        "start": "2022-12-21 00:00",
+        "end": "2026-12-21 00:00",
+        "startTs": 1671580800,
+        "endTs": 1797811200
+      }
+    }
+  },
+  {
+    "symbol": "AAPL",
+    "displayName": "Apple Inc.",
+    "category": "US Stocks (NASDAQ/NYSE)",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "digits": 2,
+    "pipSize": 0.01,
+    "unitLabel": "$",
+    "source": "getdata-finance (AAPL OHLCV MIT sample)",
+    "sourceUrl": "https://github.com/getdata-finance/aapl-5m-ohlcv-stocks-historical-data",
+    "license": "MIT License (free evaluation sample)",
+    "volumeNote": "Reported sample bar volume (UTC timestamps converted to NY session)",
+    "caveat": "Regular US equity session (09:30\u201316:00 ET). 4H and 1D resampled cleanly from 1H bars.",
+    "sessions": [
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "5m": {
+        "timeframe": "5m",
+        "bars": 2400,
+        "start": "2026-08-13 15:00",
+        "end": "2026-09-25 19:55",
+        "startTs": 1786633200,
+        "endTs": 1790366100
+      },
+      "15m": {
+        "timeframe": "15m",
+        "bars": 2000,
+        "start": "2026-06-08 14:00",
+        "end": "2026-09-25 19:45",
+        "startTs": 1780927200,
+        "endTs": 1790365500
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 1600,
+        "start": "2026-03-31 19:30",
+        "end": "2026-09-25 19:30",
+        "startTs": 1774985400,
+        "endTs": 1790364600
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 889,
+        "start": "2026-03-26 13:00",
+        "end": "2026-09-25 19:00",
+        "startTs": 1774530000,
+        "endTs": 1790362800
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 254,
+        "start": "2026-03-26 12:00",
+        "end": "2026-09-25 16:00",
+        "startTs": 1774526400,
+        "endTs": 1790352000
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 127,
+        "start": "2026-03-26 04:00",
+        "end": "2026-09-25 04:00",
+        "startTs": 1774497600,
+        "endTs": 1790308800
+      }
+    }
+  },
+  {
+    "symbol": "AMD",
+    "displayName": "Advanced Micro Devices",
+    "category": "US Stocks (NASDAQ/NYSE)",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "digits": 2,
+    "pipSize": 0.01,
+    "unitLabel": "$",
+    "source": "getdata-finance (AMD OHLCV MIT sample)",
+    "sourceUrl": "https://github.com/getdata-finance/amd-5m-ohlcv-stocks-historical-data",
+    "license": "MIT License (free evaluation sample)",
+    "volumeNote": "Reported sample bar volume",
+    "caveat": "30m/1H/4H/1D resampled from authentic 15m bars (Mar\u2013Sep 2026).",
+    "sessions": [
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "5m": {
+        "timeframe": "5m",
+        "bars": 2400,
+        "start": "2026-08-13 15:00",
+        "end": "2026-09-25 19:55",
+        "startTs": 1786633200,
+        "endTs": 1790366100
+      },
+      "15m": {
+        "timeframe": "15m",
+        "bars": 2000,
+        "start": "2026-06-08 14:00",
+        "end": "2026-09-25 19:45",
+        "startTs": 1780927200,
+        "endTs": 1790365500
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 1400,
+        "start": "2026-04-23 15:30",
+        "end": "2026-09-25 19:30",
+        "startTs": 1776958200,
+        "endTs": 1790364600
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 889,
+        "start": "2026-03-26 13:00",
+        "end": "2026-09-25 19:00",
+        "startTs": 1774530000,
+        "endTs": 1790362800
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 254,
+        "start": "2026-03-26 12:00",
+        "end": "2026-09-25 16:00",
+        "startTs": 1774526400,
+        "endTs": 1790352000
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 127,
+        "start": "2026-03-26 04:00",
+        "end": "2026-09-25 04:00",
+        "startTs": 1774497600,
+        "endTs": 1790308800
+      }
+    }
+  },
+  {
+    "symbol": "AMZN",
+    "displayName": "Amazon.com Inc.",
+    "category": "US Stocks (NASDAQ/NYSE)",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "digits": 2,
+    "pipSize": 0.01,
+    "unitLabel": "$",
+    "source": "getdata-finance (AMZN OHLCV MIT sample)",
+    "sourceUrl": "https://github.com/getdata-finance/amzn-15m-ohlcv-stocks-historical-data",
+    "license": "MIT License (free evaluation sample)",
+    "volumeNote": "Reported sample bar volume",
+    "caveat": "30m/4H/1D resampled cleanly from authentic 15m/1H bars.",
+    "sessions": [
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "15m": {
+        "timeframe": "15m",
+        "bars": 1800,
+        "start": "2026-06-17 14:00",
+        "end": "2026-09-25 19:45",
+        "startTs": 1781704800,
+        "endTs": 1790365500
+      },
+      "30m": {
+        "timeframe": "30m",
+        "bars": 1648,
+        "start": "2026-03-26 13:30",
+        "end": "2026-09-25 19:30",
+        "startTs": 1774531800,
+        "endTs": 1790364600
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 847,
+        "start": "2026-03-26 13:00",
+        "end": "2026-09-25 19:00",
+        "startTs": 1774530000,
+        "endTs": 1790362800
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 253,
+        "start": "2026-03-26 12:00",
+        "end": "2026-09-25 16:00",
+        "startTs": 1774526400,
+        "endTs": 1790352000
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 127,
+        "start": "2026-03-26 04:00",
+        "end": "2026-09-25 04:00",
+        "startTs": 1774497600,
+        "endTs": 1790308800
+      }
+    }
+  },
+  {
+    "symbol": "NVDA",
+    "displayName": "NVIDIA Corporation",
+    "category": "US Stocks (NASDAQ/NYSE)",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "digits": 2,
+    "pipSize": 0.01,
+    "unitLabel": "$",
+    "source": "kalilurrahman/stock-market-data-hub (split-adjusted daily)",
+    "sourceUrl": "https://github.com/kalilurrahman/stock-market-data-hub",
+    "license": "Open GitHub dataset (MIT/research)",
+    "volumeNote": "Official daily share volume (split-adjusted)",
+    "caveat": "Daily historical bars through Aug 2024. Use CSV Upload for newer intraday data.",
+    "sessions": [
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "1D": {
+        "timeframe": "1D",
+        "bars": 1500,
+        "start": "2018-09-12 04:00",
+        "end": "2024-08-28 04:00",
+        "startTs": 1536724800,
+        "endTs": 1724817600
+      }
+    }
+  },
+  {
+    "symbol": "AUDUSD",
+    "displayName": "AUD / USD Spot FX",
+    "category": "Forex",
+    "exchange": "FX Spot (getdata-finance)",
+    "currency": "USD",
+    "timezone": "UTC",
+    "digits": 5,
+    "pipSize": 0.0001,
+    "unitLabel": "pips",
+    "source": "getdata-finance (AUDUSD OHLCV MIT sample)",
+    "sourceUrl": "https://github.com/getdata-finance/audusd-30m-ohlcv-forex-historical-data",
+    "license": "MIT License (free evaluation sample)",
+    "volumeNote": "Tick/quote activity proxy (spot FX)",
+    "caveat": "4H and 1D resampled cleanly from authentic 1H UTC bars (Mar\u2013Sep 2026).",
+    "sessions": [
+      "Asian",
+      "London",
+      "NY AM",
+      "NY PM"
+    ],
+    "timeframes": {
+      "30m": {
+        "timeframe": "30m",
+        "bars": 2000,
+        "start": "2026-07-30 04:30",
+        "end": "2026-09-25 20:30",
+        "startTs": 1785385800,
+        "endTs": 1790368200
+      },
+      "1H": {
+        "timeframe": "1H",
+        "bars": 1600,
+        "start": "2026-06-25 05:00",
+        "end": "2026-09-25 20:00",
+        "startTs": 1782363600,
+        "endTs": 1790366400
+      },
+      "4H": {
+        "timeframe": "4H",
+        "bars": 800,
+        "start": "2026-03-30 20:00",
+        "end": "2026-09-25 20:00",
+        "startTs": 1774900800,
+        "endTs": 1790366400
+      },
+      "1D": {
+        "timeframe": "1D",
+        "bars": 158,
+        "start": "2026-03-26 00:00",
+        "end": "2026-09-25 00:00",
+        "startTs": 1774483200,
+        "endTs": 1790294400
+      }
+    }
+  }
+]
